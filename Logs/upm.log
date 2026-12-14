@@ -1,0 +1,21 @@
+[2026-12-14T23:10:56.678Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.5f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 288624 --ipc-path Unity-Upm-288624 -l 2 --log-file C:\\Users\\rasha\\Downloads\\ADVC\#_2D_Game_Project/Logs/upm.log
+[2026-12-14T23:10:56.825Z][INFO] IPC server started (IPC path=Unity-Upm-288624).
+[2026-12-14T23:10:56.825Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-288624.
+[2026-12-14T23:11:09.952Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T23:11:10.245Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-14T23:11:10.268Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T23:11:10.929Z][INFO] config:project:get-registries --> 200 (684 ms)
+[2026-12-14T23:11:11.392Z][INFO] project:list-packages --> 200 (1124 ms)
+[2026-12-14T23:11:11.418Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-12-14T23:11:11.430Z][INFO] project:list-packages --> 200 (1478 ms)
+[2026-12-14T23:11:11.464Z][INFO] project:update-dependencies --> 200 (46 ms)
+[2026-12-14T23:11:11.495Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-14T23:11:11.984Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.113] from registry 'https://packages.unity.com'
+[2026-12-14T23:11:12.804Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.113] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 819ms)
+[2026-12-14T23:13:41.482Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-12-14T23:13:41.487Z][INFO] project:resolve-packages --> 200 (149992 ms)
